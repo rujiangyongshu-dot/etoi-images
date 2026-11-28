@@ -69,6 +69,14 @@ if not PUB: print(json.dumps({'reel': {'dry_run': c, 'audio_id': used}})); raise
 p = call(IG + '/media_publish', {'creation_id': c})
 if 'id' not in p: raise SystemExit(json.dumps({'error': p}, ensure_ascii=False))
 m = p['id']; time.sleep(5); info = call(m + '?fields=permalink,media_audio_type')
+# 2026-11-29 オーナー決定：バトンパス作戦。公開直後に案内コメントを1つ付ける（--nobaton で外す）。文面は tools/baton.json
+baton = {'status': 'skipped'}
+if '--nobaton' not in sys.argv:
+    try:
+        btxt = json.load(urllib.request.urlopen(RAW + 'tools/baton.json', timeout=30))['text']
+        br = call(m + '/comments', {'message': btxt})
+        baton = {'status': 'posted', 'comment_id': br['id']} if 'id' in br else {'status': 'failed', 'reason': str(br)[:200]}
+    except Exception as e: baton = {'status': 'failed', 'reason': str(e)[:200]}
 story = {'status': 'skipped_trial'} if TRIAL else {'status': 'failed'}
 for _ in (range(0) if TRIAL else range(2)):
     r = call(IG + '/media', {'image_url': RAW + f'reels/{RID}/story.jpg', 'media_type': 'STORIES'})
@@ -81,4 +89,4 @@ for _ in (range(0) if TRIAL else range(2)):
         if 'id' in q: story = {'status': 'published', 'media_id': q['id']}; break
     story = {'status': 'failed', 'reason': str(r)[:200]}; time.sleep(45)
 print(json.dumps({'reel': {'rid': RID, 'media_id': m, 'permalink': info.get('permalink', ''), 'audio_id': used,
-                           'media_audio_type': info.get('media_audio_type', info.get('error', '')), 'format': meta.get('format')}, 'story': story}, ensure_ascii=False))
+                           'media_audio_type': info.get('media_audio_type', info.get('error', '')), 'format': meta.get('format')}, 'story': story, 'baton': baton}, ensure_ascii=False))
