@@ -3,7 +3,7 @@
  "format_name": "ランキング（1位のその後・物語型）",
  "work": "72",
  "reuse": false,
- "hook": "消えた125億円のゴッホ",
+ "hook": "実力を腐らせない方法125億円のゴッホが教える",
  "hook_type": "驚き",
  "hook_candidates": [
   "消えた125億円のゴッホ（驚き）",
@@ -17,7 +17,7 @@
   "125億円で世界一になったゴッホ（期待）",
   "日本人が買った“世界一高い絵”（期待）"
  ],
- "caption": "消えた125億円のゴッホ。\n\nフィンセント・ファン・ゴッホ《医師ガシェの肖像》（1890）。ゴッホが亡くなる少し前、最後に世話になったお医者さんを描いた絵です。1990年、ニューヨークのオークションで、日本の製紙会社の名誉会長・齊藤了英さんが約125億円で落札。競りはわずか3分ほどで、当時の世界一高い絵になりました。でも彼は絵を倉庫にしまい、ほとんど誰にも見せませんでした。「死んだら一緒に棺に入れて焼いてほしい」という発言は強く批判され、のちに冗談だったと説明しています。6年後に彼が亡くなり、絵は売られたと伝えられましたが、いまどこにあるのか、誰も知りません。\n\n実力があるのに目立たない同僚に、送ってあげてください。\n💬 あなたの力、いまは「しまっている」？それとも「見せている」？\n\n🌐 English\nPortrait of Dr. Gachet (1890) — Vincent van Gogh\nIn 1990 a Japanese businessman bought it in about three minutes for $82.5 million, then the world record, and locked it away. He said he wanted it burned with him, later calling it a joke. Today, no one knows where it is.\nTreasure—or talent—locked away simply disappears.\n\n#仕事の悩み #生き方 #自己啓発 #名画 #ゴッホ",
+ "caption": "実力を腐らせない方法 125億円のゴッホが教える。\n持っている力も、しまい込めば無いのと同じ。仕事で実力を出し惜しみしている人に、行方不明の125億円のゴッホが教えてくれること。\n\nフィンセント・ファン・ゴッホ《医師ガシェの肖像》（1890）。ゴッホが亡くなる少し前、最後に世話になったお医者さんを描いた絵です。1990年、ニューヨークのオークションで、日本の製紙会社の名誉会長・齊藤了英さんが約125億円で落札。競りはわずか3分ほどで、当時の世界一高い絵になりました。でも彼は絵を倉庫にしまい、ほとんど誰にも見せませんでした。「死んだら一緒に棺に入れて焼いてほしい」という発言は強く批判され、のちに冗談だったと説明しています。6年後に彼が亡くなり、絵は売られたと伝えられましたが、いまどこにあるのか、誰も知りません。\n\n実力があるのに目立たない同僚に、送ってあげてください。\n💬 あなたの力、いまは「しまっている」？それとも「見せている」？\n\n🌐 English\nPortrait of Dr. Gachet (1890) — Vincent van Gogh\nIn 1990 a Japanese businessman bought it in about three minutes for $82.5 million, then the world record, and locked it away. He said he wanted it burned with him, later calling it a joke. Today, no one knows where it is.\nTreasure—or talent—locked away simply disappears.\n\n#仕事の悩み #生き方 #自己啓発 #名画 #ゴッホ",
  "audio_ids": [
   "275476500527361",
   "2866249890273268",
@@ -44,5 +44,6 @@
    "繰り返し：3コマ目の「しまい込んだ」が7コマ目と重なったため、3コマ目は「買ったのは日本人」に変更",
    "書き出し後：0.3秒・1.5秒・3秒・8秒・中ほど・最後のコマを確認。部屋の画像の額に絵がはまっている。2コマ目と最後の顔の寄りで文字が口にかかっていたので cam を下げて直した。英語は全ショットにあり"
   ]
- }
+ },
+ "hook_before": "消えた125億円のゴッホ"
 }

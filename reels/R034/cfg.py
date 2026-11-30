@@ -11,8 +11,8 @@ HSIZE=78
 TSIZE=62
 HOOK_Y=0.62
 SLIDES=[
- {'img':'room','cam':(0.5,0.52,1.0),'t':['5,000円で売られた','真珠の耳飾りの少女'],'size':150,'en':'Girl with a Pearl Earring—sold for about 30 euros.'},
- {'hook':True,'img':'d','cam':(0.40,0.56,0.36),'t':['5,000円で売られた','真珠の耳飾りの少女'],'size':140,'en':'Girl with a Pearl Earring—sold for about 30 euros.'},
+ {'img':'room','cam':(0.5,0.52,1.0),'t':['本物を見抜く目の持ち方', '真珠の耳飾りの少女が教える'],'size':150,'en':'How to spot the real thing — a lesson from Girl with a Pearl Earring.'},
+ {'hook':True,'img':'d','cam':(0.40,0.56,0.36),'t':['本物を見抜く目の持ち方', '真珠の耳飾りの少女が教える'],'size':140,'en':'How to spot the real thing — a lesson from Girl with a Pearl Earring.'},
  {'hook':True,'img':'d','cam':(0.42,0.58,0.55),'t':['ただの安物？ 違う。','見抜いた人が、いた。'],'en':'Just junk? No. Someone saw what it really was.'},
  {'hook':True,'img':'d','cam':(0.62,0.40,0.50),'t':['そして彼の死後、','ある秘密が明らかになる。'],'en':'And after his death, a secret came to light.'},
  {'img':'d','cam':(0.39,0.53,0.36),'t':['実はこの少女、モデルはいない。','想像で描かれた顔だ。'],'en':'In fact, there was no model. She is an imagined face.'},

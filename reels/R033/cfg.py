@@ -11,8 +11,8 @@ HSIZE=78
 TSIZE=62
 HOOK_Y=0.62
 SLIDES=[
- {'img':'room','cam':(0.5,0.52,1.0),'t':['消えた','125億円のゴッホ'],'size':160,'en':'The vanished $82.5 million Van Gogh.'},
- {'hook':True,'img':'d','cam':(0.33,0.38,0.32),'t':['消えた','125億円のゴッホ'],'size':150,'en':'The vanished $82.5 million Van Gogh.'},
+ {'img':'room','cam':(0.5,0.52,1.0),'t':['実力を腐らせない方法', '125億円のゴッホが教える'],'size':160,'en':'How not to let your talent rot — a lesson from a $82.5M Van Gogh.'},
+ {'hook':True,'img':'d','cam':(0.33,0.38,0.32),'t':['実力を腐らせない方法', '125億円のゴッホが教える'],'size':150,'en':'How not to let your talent rot — a lesson from a $82.5M Van Gogh.'},
  {'hook':True,'img':'d','cam':(0.30,0.40,0.50),'t':['盗まれた？ 違う。','買ったのは、日本人だった。'],'en':'Stolen? No. The buyer was Japanese.'},
  {'hook':True,'img':'d','cam':(0.75,0.85,0.40),'t':['そして持ち主の“ある一言”が、','強く責められる。'],'en':'And one remark from its owner would draw fierce criticism.'},
  {'img':'d','cam':(0.50,0.50,0.90),'t':['ニューヨークのオークション。','たった3分で決まった。'],'en':'At a New York auction, it was over in about three minutes.'},

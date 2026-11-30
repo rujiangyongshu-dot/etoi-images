@@ -11,8 +11,8 @@ HSIZE=78
 TSIZE=62
 HOOK_Y=0.62
 SLIDES=[
- {'img':'room','cam':(0.5,0.52,1.0),'t':['45ポンドが、', '680億円に'],'size':160,'en':'From £45 to $450 million.'},
- {'hook':True,'img':'d','cam':(0.49,0.36,0.26),'t':['45ポンドが、', '680億円に'],'size':160,'en':'From £45 to $450 million.'},
+ {'img':'room','cam':(0.5,0.52,1.0),'t':['45ポンド→680億円', '評価が変わった理由'],'size':160,'en':'£45 to $450 million — why its value changed.'},
+ {'hook':True,'img':'d','cam':(0.49,0.36,0.26),'t':['45ポンド→680億円', '評価が変わった理由'],'size':160,'en':'£45 to $450 million — why its value changed.'},
  {'hook':True,'img':'d','cam':(0.49,0.50,0.50),'t':['安い絵だと思った？ 違う。','のちに、史上最高の約680億円。'],'en':'Cheap? No. It became the most expensive painting ever: about $450 million.'},
  {'hook':True,'img':'d','cam':(0.80,0.80,0.40),'t':['45ポンド → ？ → 680億円','？と、絵の行方を埋めていく。'],'en':'£45 → ? → $450M. Let’s fill in the blank—and where it is now.'},
  {'img':'d','cam':(0.12,0.55,0.40),'t':['1958年、弟子の絵として','わずか45ポンドで売られた。'],'en':'In 1958 it sold for just £45, as the work of a pupil.'},

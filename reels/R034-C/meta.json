@@ -3,8 +3,8 @@
  "format_name": "元画商のお金と戦略（2巡目・物語型）",
  "work": "73",
  "reuse": false,
- "hook": "5,000円で名画を手に入れた男",
- "hook_type": "期待",
+ "hook": "5,000円で名画を手にした男彼だけが見ていたもの",
+ "hook_type": "驚き",
  "hook_candidates": [
   "5,000円で売られた真珠の耳飾りの少女（驚き）",
   "真珠の耳飾りの少女、5,000円（驚き）",
@@ -17,7 +17,7 @@
   "見抜いた2人が5,000円で手にしたフェルメール（期待）",
   "5,000円の絵が、美術館の宝に（期待・「宝」は誇張のおそれで不採用）"
  ],
- "caption": "5,000円で名画を手に入れた男。\n\nヨハネス・フェルメール《真珠の耳飾りの少女》（1665年頃）。実はこの少女、特定のモデルはいない「想像の顔」です。描かれてから約200年、どこにあったかよく分かっていません。1881年、ハーグのオークションに、ひどく汚れて何の絵か分からない状態で出されました。フェルメールだと見抜いたのは、友人どうしの2人。競り合わないと約束し、そのうちの1人デ・トンベが、今のお金で約5,000円（2ギルダー30セント）で手に入れました。21年後に彼が亡くなると、秘密の遺言で、この絵を含む12点をマウリッツハイス美術館に贈っていたことが分かりました。\n\n安く見られて悔しい思いをしている友人に、送ってあげてください。\n💬 あなたは「見抜く側」？ それとも「見抜かれるのを待つ側」？\n\n🌐 English\nGirl with a Pearl Earring (c. 1665) — Johannes Vermeer\nAfter about 200 years out of sight, it appeared at an 1881 auction, filthy and unidentified. Two friends recognized it, agreed not to bid against each other, and one bought it for about 30 euros. His secret will left it to the Mauritshuis.\nA low price tag never changes what’s inside.\n\n#仕事の悩み #生き方 #自己啓発 #名画 #フェルメール",
+ "caption": "5,000円で名画を手にした男 彼だけが見ていたもの。\n値札や見た目ではなく、中身を見抜ける人がチャンスをつかむ。汚れて5,000円で売られていた名画を見抜いた2人の実話です。\n\nヨハネス・フェルメール《真珠の耳飾りの少女》（1665年頃）。実はこの少女、特定のモデルはいない「想像の顔」です。描かれてから約200年、どこにあったかよく分かっていません。1881年、ハーグのオークションに、ひどく汚れて何の絵か分からない状態で出されました。フェルメールだと見抜いたのは、友人どうしの2人。競り合わないと約束し、そのうちの1人デ・トンベが、今のお金で約5,000円（2ギルダー30セント）で手に入れました。21年後に彼が亡くなると、秘密の遺言で、この絵を含む12点をマウリッツハイス美術館に贈っていたことが分かりました。\n\n安く見られて悔しい思いをしている友人に、送ってあげてください。\n💬 あなたは「見抜く側」？ それとも「見抜かれるのを待つ側」？\n\n🌐 English\nGirl with a Pearl Earring (c. 1665) — Johannes Vermeer\nAfter about 200 years out of sight, it appeared at an 1881 auction, filthy and unidentified. Two friends recognized it, agreed not to bid against each other, and one bought it for about 30 euros. His secret will left it to the Mauritshuis.\nA low price tag never changes what’s inside.\n\n#仕事の悩み #生き方 #自己啓発 #名画 #フェルメール",
  "audio_ids": [
   "540038253374475",
   "562186269039676",
@@ -45,5 +45,6 @@
    "書き出し後：0.3秒・1.5秒・3秒・8秒・中ほど・最後のコマを確認。1.5秒・8秒・最後のコマで文字が口にかかっていたので cam を下げて直した（3回）。部屋の画像の額に絵がはまっている。英語は全ショットにあり"
   ]
  },
+ "hook_before": "5,000円で売られた真珠の耳飾りの少女",
  "variant_of": "R034"
 }

@@ -11,8 +11,8 @@ HSIZE=78
 TSIZE=62
 HOOK_Y=0.62
 SLIDES=[
- {'img':'room','cam':(0.5,0.52,1.0),'t':['90歳で取り返した','200億円のクリムト'],'size':150,'en':'At 90, she won back a $135 million Klimt.'},
- {'hook':True,'img':'d','cam':(0.61,0.22,0.28),'t':['90歳で取り返した','200億円のクリムト'],'size':140,'en':'At 90, she won back a $135 million Klimt.'},
+ {'img':'room','cam':(0.5,0.52,1.0),'t':['「もう遅い」は思い込み', '90歳で200億円の絵を取り返した'],'size':150,'en':'"Too late" is just a belief — at 90, she won back a $135M painting.'},
+ {'hook':True,'img':'d','cam':(0.61,0.22,0.28),'t':['「もう遅い」は思い込み', '90歳で200億円の絵を取り返した'],'size':140,'en':'"Too late" is just a belief — at 90, she won back a $135M painting.'},
  {'hook':True,'img':'d','cam':(0.60,0.30,0.45),'t':['年だから、もう遅い？ 違う。','彼女は、国を相手に戦った。'],'en':'Too old? No. She took on a whole country.'},
  {'hook':True,'img':'d','cam':(0.63,0.40,0.40),'t':['そして最後に、買った人が','この絵をある名前で呼んだ。'],'en':'And in the end, the buyer gave it an unforgettable name.'},
  {'img':'d','cam':(0.30,0.55,0.60),'t':['砂糖王の妻を描いた金色の絵を、','ナチスが一家から奪った。'],'en':'A sugar magnate’s golden portrait of his wife—seized from the family home by the Nazis.'},

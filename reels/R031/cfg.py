@@ -11,8 +11,8 @@ HSIZE=78
 TSIZE=62
 HOOK_Y=0.62
 SLIDES=[
- {'img':'room','cam':(0.5,0.52,1.0),'t':['45ポンドの','ダ・ヴィンチ'],'size':160,'en':'A Leonardo da Vinci, sold for £45.'},
- {'hook':True,'img':'d','cam':(0.49,0.36,0.26),'t':['45ポンドの','ダ・ヴィンチ'],'size':160,'en':'A Leonardo da Vinci, sold for £45.'},
+ {'img':'room','cam':(0.5,0.52,1.0),'t':['安く見られても', '価値は消えない'],'size':160,'en':"Being undervalued doesn't erase your worth."},
+ {'hook':True,'img':'d','cam':(0.49,0.36,0.26),'t':['安く見られても', '価値は消えない'],'size':160,'en':"Being undervalued doesn't erase your worth."},
  {'hook':True,'img':'d','cam':(0.49,0.50,0.50),'t':['安い絵だと思った？ 違う。','のちに、史上最高の約680億円。'],'en':'Cheap? No. It became the most expensive painting ever: about $450 million.'},
  {'hook':True,'img':'d','cam':(0.80,0.80,0.40),'t':['45ポンド → ？ → 680億円','？と、絵の行方を埋めていく。'],'en':'£45 → ? → $450M. Let’s fill in the blank—and where it is now.'},
  {'img':'d','cam':(0.12,0.55,0.40),'t':['1958年、弟子の絵として','わずか45ポンドで売られた。'],'en':'In 1958 it sold for just £45, as the work of a pupil.'},
