@@ -65,7 +65,17 @@ shots = [s for s in C.SLIDES if not s.get('mock')]
 mock = next((s for s in C.SLIDES if s.get('mock')), shots[0])
 DUR = list(getattr(C, 'DUR', None) or ([3.4] + [3.6] * (len(shots) - 2) + [4.2]))
 # 2026-11-28 オーナー決定：参考リールに合わせてテンポ1.1倍（2コマ目以降の尺を約1割短く。1コマ目の部屋の画像はそのまま）
-PACE = getattr(C, 'PACE', 0.9); DUR = [d if i == 0 else round(d * PACE, 2) for i, d in enumerate(DUR)]
+# 2026-11-30 オーナー決定：速すぎて意味が分からないまま次へ進まれるのを防ぐ。1.1倍はやめ（PACE=1.0）、
+# 各ショットは「読み切れる長さ」を下限にする（日本語 READ_CPS=6.5字/秒＋1.0秒）。最後の言葉のショットは余韻 +1.5秒。
+PACE = getattr(C, 'PACE', 1.0); DUR = [d if i == 0 else round(d * PACE, 2) for i, d in enumerate(DUR)]
+_cps = getattr(C, 'READ_CPS', 6.5)
+_last = max([i for i, s in enumerate(shots) if s.get('t') and not s.get('mock')] or [0])
+for i, s in enumerate(shots):
+    if i == 0 or not s.get('t') or i >= len(DUR): continue
+    _n = sum(len(x) for x in (s['t'] if isinstance(s['t'], list) else [s['t']]))
+    _need = 1.0 + _n / _cps + (1.5 if i == _last else 0)
+    if s.get('hook'): _need = max(1.6, min(_need, 2.4))
+    DUR[i] = round(max(DUR[i], _need), 2)
 XF = getattr(C, 'XF', 0.5); END = getattr(C, 'END', 3.0); ZOOM = getattr(C, 'ZOOM', 1.18)
 ease = lambda t: t * t * (3 - 2 * t)
 layers = []
