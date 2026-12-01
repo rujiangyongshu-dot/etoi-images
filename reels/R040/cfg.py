@@ -21,8 +21,8 @@ SLIDES=[
  {'img':'d','cam':(0.50,0.40,0.75),'t':['約25年後、彼は画家に','この場面の絵を頼みました。'],'en':'About 25 years later, he asked a painter to paint this very scene.'},
  {'img':'d','cam':(0.30,0.35,0.60),'t':['その後、彼は国会議員になり、','ロンドン市長にもなりました。'],'en':'Later he became a Member of Parliament and Lord Mayor of London.'},
  {'img':'d','cam':(0.50,0.50,1.0),'t':['そして最後に、この絵を','学校に贈りました。'],'en':'In the end, he left the painting to a school.'},
- {'img':'d','cam':(0.55,0.45,0.60),'t':['“若者にいちばん役立つ','教えになるように”と願って。'],'en':'He hoped it would be “a most useful lesson” for young people.'},
+ {'img':'d','cam':(0.55,0.45,0.60),'t':['「若い人の役に立つように」と', '願ったのです。'],'en':'He hoped it would be a useful lesson for young people.'},
  {'img':'d','cam':(0.45,0.70,0.50),'t':['つらい過去は、かくせば弱みです。','見せれば、だれかの力になります。'],'en':'Hidden, a painful past is a weakness. Shared, it becomes someone’s strength.'},
- {'img':'d','cam':(0.47,0.62,0.45),'t':['昔の失敗を、かくしたくなったら、','後輩に話してみてください。'],'en':'When you want to hide an old failure, try telling it to someone younger.'},
+ {'img':'d','cam':(0.47,0.62,0.45),'t':['昔の失敗をかくしたくなったら、', '後輩に話してみてください。'],'en':'When you want to hide an old failure, try telling it to someone younger.'},
  {'img':'d','mock':True},
 ]

@@ -4,7 +4,7 @@
  "work": "06",
  "reuse": false,
  "hook": "失敗で笑い者になったらこの画家の立て直し方",
- "hook_type": "危機感",
+ "hook_type": "驚き",
  "benefit": "仕事の大失敗で笑われたときに、①直すところは直す②場所を変える③誇りは手放さない、の3つで立て直せると分かる。",
  "hook_candidates": [
   "大失敗の立て直し方／“不快な絵”と笑われた画家に学ぶ（驚き）",
@@ -18,7 +18,7 @@
   "場所を変えたら大成功／笑われた画家の逆転（期待）",
   "炎上から30年後の“最高傑作”（期待・「炎上」は今の言葉なので不採用）"
  ],
- "caption": "失敗で笑い者になったら この画家の立て直し方。\n仕事の大失敗で笑われたときに、「直す・場所を変える・誇りは手放さない」の3つで立て直せると分かる話です。\n\nジョン・シンガー・サージェント《マダムX》（1883〜84）。モデルはパリで名の知られたゴートロー夫人。はじめの絵では、宝石のついた肩ひもが肩からずり落ちていました。1884年、パリで一番の展覧会に出すと、ほめられるより笑われ、批評誌には「単に不快な肖像」とまで書かれました。夫人の評判も傷つきました。\n画家は肩ひもをかき直し、イギリスでお客さんを探すようになって、大きな成功をおさめます。それでもこの絵は30年以上手元に置き、1916年にメトロポリタン美術館へ売るとき「たぶん、私の最高傑作だ」と言いました。\n\n仕事の失敗で落ちこんでいる人に、送ってあげてください。\n💬 3つのうち、今のあなたに一番必要なのは？ 直す／場所を変える／手放さない\n\n🌐 English\nMadame X (Madame Pierre Gautreau) (1883–84) — John Singer Sargent\nMocked at the 1884 Paris Salon for a jeweled strap slipping off the shoulder, the portrait was called “simply a disagreeable portrait.” Sargent repainted the strap, found great success in England, kept the picture for over 30 years, and sold it to the Met in 1916, calling it perhaps the best thing he had done.\nFix what needs fixing. Change your stage. Never give up your pride.\n\n#仕事の悩み #生き方 #自己啓発 #名画 #マダムX",
+ "caption": "失敗で笑い者になったら この画家の立て直し方。\n仕事の大失敗で笑われたときに、「直す・場所を変える・誇りは手放さない」の3つで立て直せると分かる話です。\n\nジョン・シンガー・サージェント《マダムX》（1883〜84）。モデルはパリで名の知られたゴートロー夫人。はじめの絵では、宝石のついた肩ひもが肩からずり落ちていました。1884年、パリで一番の展覧会に出すと、ほめられるより笑われ、絵の雑誌には「いやな感じの絵」とまで書かれました。夫人の評判も傷つきました。\n画家は肩ひもをかき直し、イギリスでお客さんを探すようになって、大きな成功をおさめました。それでもこの絵は30年以上手元に置き、1916年にメトロポリタン美術館へ売るとき「たぶん、私のいちばんの作品だ」と言いました。\n\n仕事の失敗で落ちこんでいる人に、送ってあげてください。\n💬 3つのうち、今のあなたに一番必要なのは？ 直す／場所を変える／手放さない\n\n🌐 English\nMadame X (Madame Pierre Gautreau) (1883–84) — John Singer Sargent\nMocked at the 1884 Paris Salon for a jeweled strap slipping off the shoulder, the portrait was called “simply a disagreeable portrait.” Sargent repainted the strap, found great success in England, kept the picture for over 30 years, and sold it to the Met in 1916, calling it perhaps the best thing he had done.\nFix what needs fixing. Change your stage. Never give up your pride.\n\n#仕事の悩み #生き方 #自己啓発 #名画 #マダムX",
  "audio_ids": [
   "322514430236001",
   "1540755600953104",
@@ -47,5 +47,7 @@
   ]
  },
  "cover": "cover.jpg",
+ "rewritten": "2026-12-01 小学校の教科書の言葉・得と場面",
+ "hook_before": "大失敗の立て直し方“不快な絵”と笑われた画家に学ぶ",
  "variant_of": "R038"
 }
