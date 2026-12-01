@@ -3,9 +3,9 @@
  "format_name": "常識の逆張り（2巡目・物語型・企画展枠）",
  "work": "74",
  "reuse": false,
- "hook": "レッテルで 価値は決まらないダ・ヴィンチの絵が証明",
+ "hook": "人の決めつけに負けないダ・ヴィンチの絵が教えます",
  "hook_type": "期待",
- "benefit": "職場でまちがったイメージで決めつけられても、自分の価値は他人の呼び名ではなく中身で決まると落ち着いて考えられるようになる。",
+ "benefit": "人がつけた呼び名やイメージと、本当の価値は別のもの。",
  "hook_candidates": [
   "レッテルで価値は決まらない／ダ・ヴィンチの絵が証明（期待）",
   "呼び名より中身が残る／世界に15点のダ・ヴィンチ（期待）",
@@ -18,7 +18,7 @@
   "声の大きい人に負けそうなとき／ダ・ヴィンチの絵を思い出して（危機感）",
   "肩書きで判断されると損をする／ダ・ヴィンチの“名前ちがい”の絵（危機感・言い過ぎなので不採用）"
  ],
- "caption": "レッテルで 価値は決まらない ダ・ヴィンチの絵が証明。\n職場でまちがったイメージで決めつけられたときに、「自分の価値は呼び名ではなく中身で決まる」と落ち着いて考えられるようになる話です。\n\nレオナルド・ダ・ヴィンチ《美しきフェロニエール》（1490〜97年頃）。ダ・ヴィンチ本人がかいたとされる絵は、世界に15点ほどしか残っていません。この絵はそのうちの1点です。でも「美しきフェロニエール」という呼び名は、あとからまちがって付いたものです。ルーヴル美術館での正しい題は《女性の肖像》。モデルがだれなのかも、今もはっきりしていません（いちばん有力なのは、ミラノを治めた公爵の恋人ルクレツィア・クリヴェッリという説）。\n1920年代、アメリカで「本物はうちにある絵だ」と言い張る持ち主の裁判が起き、お金を払う形で和解しました。その「もう1枚」は2010年、ダ・ヴィンチの弟子筋の作として売られました。まちがった名前で呼ばれても、本物の価値は下がりませんでした。\n\n職場で誤解されて悩んでいる人に、送ってあげてください。\n💬 あなたが貼られて困った「レッテル」は？ ひと言でどうぞ\n\n🌐 English\nPortrait of a Woman, known as La Belle Ferronnière (c. 1490–97) — Leonardo da Vinci\nOne of only about 15 surviving paintings by Leonardo, it carries a nickname attached to it by mistake, and the sitter is still uncertain. In the 1920s an American owner went to court claiming his version was the real one; that “other” painting was later sold as the work of a follower.\nLabels come from others. Your worth comes from what’s inside.\n\n#美しきフェロニエール #レオナルドダヴィンチ #名画 #仕事の悩み #生き方",
+ "caption": "人の決めつけに負けない ダ・ヴィンチの絵が教えます。\n職場でまちがったイメージで決めつけられたときに、「呼び名と本当の価値は別のもの。中身を見せつづければいい」と考えられるようになる話です。\n\nレオナルド・ダ・ヴィンチの《美しきフェロニエール》（1490〜97年ごろ）。ダ・ヴィンチがかいた絵は、世界に15点ほどしか残っていません。この絵は、そのうちの1点です。でも「美しきフェロニエール」という名前は、あとからまちがって付いたものです。ルーヴル美術館での本当の題は《女性の肖像》です。この女の人がだれなのかも、今もわかっていません。\nところが1920年代、アメリカで「本物は、うちにある絵だ」と言い張る人が裁判を起こしました。でも、その「もう1枚」は、のちに弟子たちの絵として売られました。まちがった名前で呼ばれても、本物の価値は下がりませんでした。\n\n職場でまちがったイメージで決めつけられて、悩んでいる人に送ってください。\n💬 あなたが言われて困った「決めつけ」は？ ひと言でどうぞ\n\n🌐 English\nPortrait of a Woman, known as La Belle Ferronnière (c. 1490–97) — Leonardo da Vinci\nIt is one of only about 15 paintings by Leonardo left in the world. Its famous name was given by mistake, and no one knows for sure who the woman is. In the 1920s, an American man went to court saying his copy was the real one. His painting was later sold as work by Leonardo's followers.\nThe name people give you and your real value are two different things.\n\n#美しきフェロニエール #レオナルドダヴィンチ #名画 #仕事の悩み #生き方",
  "audio_ids": [
   "1421983721945227",
   "745572315109567",
@@ -51,5 +51,8 @@
    "書き出し後：0.3秒・1.5秒・3秒・8秒・中ほど・最後のコマを確認。額に絵がはまっている、文字は顔にかからない、英語あり"
   ]
  },
- "cover": "cover.jpg"
+ "cover": "cover.jpg",
+ "hook_before": "レッテルで 価値は決まらないダ・ヴィンチの絵が証明",
+ "scene": "職場でまちがったイメージで決めつけられたとき。",
+ "rewritten": "2026-12-01 小学校の教科書の言葉・得と場面"
 }
