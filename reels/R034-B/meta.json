@@ -17,7 +17,7 @@
   "見抜いた2人が5,000円で手にしたフェルメール（期待）",
   "5,000円の絵が、美術館の宝に（期待・「宝」は誇張のおそれで不採用）"
  ],
- "caption": "見る目がないと損をする 5,000円で売られた名画。\n値札や見た目ではなく、中身を見抜ける人がチャンスをつかむ。汚れて5,000円で売られていた名画を見抜いた2人の実話です。\n\nヨハネス・フェルメール《真珠の耳飾りの少女》（1665年頃）。実はこの少女、特定のモデルはいない「想像の顔」です。描かれてから約200年、どこにあったかよく分かっていません。1881年、ハーグのオークションに、ひどく汚れて何の絵か分からない状態で出されました。フェルメールだと見抜いたのは、友人どうしの2人。競り合わないと約束し、そのうちの1人デ・トンベが、今のお金で約5,000円（2ギルダー30セント）で手に入れました。21年後に彼が亡くなると、秘密の遺言で、この絵を含む12点をマウリッツハイス美術館に贈っていたことが分かりました。\n\n安く見られて悔しい思いをしている友人に、送ってあげてください。\n💬 あなたは「見抜く側」？ それとも「見抜かれるのを待つ側」？\n\n🌐 English\nGirl with a Pearl Earring (c. 1665) — Johannes Vermeer\nAfter about 200 years out of sight, it appeared at an 1881 auction, filthy and unidentified. Two friends recognized it, agreed not to bid against each other, and one bought it for about 30 euros. His secret will left it to the Mauritshuis.\nA low price tag never changes what’s inside.\n\n#仕事の悩み #生き方 #自己啓発 #名画 #フェルメール",
+ "caption": "見る目がないと損をする 5,000円で売られた名画。\n部下や仲間、取引先を肩書きや見た目で決めつけそうなときに、「中身を見る人だけが、本当の宝を見つけられる」と考えられるようになる話です。\n\nヨハネス・フェルメール《真珠の耳飾りの少女》（1665年ごろ）。この少女には、モデルがいません。想像でかかれた顔です。かかれてから約200年、この絵がどこにあったのかは、よくわかっていません。1881年、オランダのオークションに、ひどくよごれて、だれの絵かわからない姿で出されました。\nでも、2人の友だちが「これはフェルメールの絵だ」と気づきました。2人は取り合わないと決め、1人が今のお金で約5,000円（約30ユーロ）で買いました。21年後に彼が亡くなると、ひみつの遺言で、この絵が美術館におくられていたことがわかりました。\nねだんが安くても、中身のねうちは同じです。\n\n人を見る目をみがきたい人に、送ってください。\n💬 あなたが「見た目とちがった！」と思った人はいますか？ はい／いいえ\n\n🌐 English\nGirl with a Pearl Earring (c. 1665) — Johannes Vermeer\nThe girl had no model; her face was imagined. In 1881 the painting went up for sale covered in dirt, and no one knew who painted it. Two friends saw it was a Vermeer, agreed not to bid against each other, and one bought it for about 30 euros in today's money. When he died, his will gave it to a museum.\nA low price doesn't change what's inside.\n\n#仕事の悩み #生き方 #自己啓発 #名画 #フェルメール",
  "audio_ids": [
   "540038253374475",
   "562186269039676",
@@ -45,6 +45,9 @@
    "書き出し後：0.3秒・1.5秒・3秒・8秒・中ほど・最後のコマを確認。1.5秒・8秒・最後のコマで文字が口にかかっていたので cam を下げて直した（3回）。部屋の画像の額に絵がはまっている。英語は全ショットにあり"
   ]
  },
- "hook_before": "5,000円で売られた真珠の耳飾りの少女",
+ "hook_before": "本物を見抜く目の持ち方真珠の耳飾りの少女が教える",
+ "benefit": "ねだんや見た目ではなく、中身を見る人だけが本当の宝を見つけられる。",
+ "scene": "部下や仲間、取引先を、肩書きや見た目で決めつけそうなとき。",
+ "rewritten": "2026-12-01 小学校の教科書の言葉・得と場面",
  "variant_of": "R034"
 }
