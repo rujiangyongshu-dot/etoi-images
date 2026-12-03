@@ -48,7 +48,5 @@
   ]
  },
  "hook_before": "メモ係は、損な役じゃない 夫はギロチン、仕事は妻が残した",
- "question": "あなたのチームの「記録係」はだれですか？",
- "narration": true,
- "narration_voice": "Open JTalk（mei）"
+ "question": "あなたのチームの「記録係」はだれですか？"
 }

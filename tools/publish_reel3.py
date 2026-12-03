@@ -50,6 +50,8 @@ try:
     if total > 75: prob.append(f'長さ約{total:.0f}秒（75秒以内）')  # v3（11/23）：16秒上限は効果がなかったので撤廃
 except Exception as e:
     prob.append('cfg.py を読めない: ' + str(e)[:60])
+# 2026-12-03 オーナー（絶対）：声のナレーション（機械の声）はブランドを傷つけるので付けない
+if "'vo':" in cfg or meta.get('narration'): prob.append('声のナレーションが入っている（12/3 オーナー：禁止）')
 if prob: raise SystemExit(json.dumps({'error': 'rule_gate', 'rid': RID, 'problems': prob}, ensure_ascii=False))
 c = used = None; errs = []
 for aid in meta['audio_ids']:

@@ -48,7 +48,5 @@
   ]
  },
  "hook_before": "足りない所より、強みを見る 欠けても70億円のダ・ヴィンチ",
- "question": "あなたの「残っている強み」は何ですか？",
- "narration": true,
- "narration_voice": "Open JTalk（mei）"
+ "question": "あなたの「残っている強み」は何ですか？"
 }
