@@ -11,8 +11,8 @@ HSIZE=78
 TSIZE=62
 HOOK_Y=0.62
 SLIDES=[
- {'img':'room','cam':(0.5,0.50,1.0),'t':['大失敗の立て直し方', '「いやな絵」と笑われた画家に学ぶ'],'size':160,'en':'How to recover from a big failure — from a painter whose work was laughed at.'},
- {'hook':True,'img':'d','cam':(0.47,0.22,0.26),'t':['大失敗の立て直し方', '「いやな絵」と笑われた画家に学ぶ'],'size':140,'en':'How to recover from a big failure — from a painter whose work was laughed at.'},
+ {'img':'room','cam':(0.5,0.50,1.0),'t':['「マダムX」で笑われた画家', '大失敗の立て直し方は3つ'],'size':160,'en':"The painter laughed at for 'Madame X' — 3 ways to recover from a big failure."},
+ {'hook':True,'img':'d','cam':(0.47,0.22,0.26),'t':['「マダムX」で笑われた画家', '大失敗の立て直し方は3つ'],'size':140,'en':"The painter laughed at for 'Madame X' — 3 ways to recover from a big failure."},
  {'hook':True,'img':'d','cam':(0.45,0.30,0.42),'t':['笑われたら終わり？','いいえ。答えはこの絵にあります。'],'en':'Is being laughed at the end? No. The answer is in this painting.'},
  {'hook':True,'img':'d','cam':(0.50,0.45,0.85),'t':['笑われて、パリを去った画家は、', 'この絵を30年手放しませんでした。'],'en':'Mocked, he left Paris — and still kept it for 30 years.'},
  {'img':'d','cam':(0.40,0.32,0.30),'t':['はじめは、ドレスの肩ひもが','ずり落ちていました。'],'en':'In the first version, a jeweled strap had slipped off her shoulder.'},
