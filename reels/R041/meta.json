@@ -3,7 +3,7 @@
  "format_name": "支えてくれた人（2巡目・物語型）",
  "work": "28",
  "reuse": false,
- "hook": "メモ係は、損な役じゃない 夫はギロチン、仕事は妻が残した",
+ "hook": "ギロチンで消えた化学者目立たない仕事の本当の価値",
  "hook_type": "驚き",
  "benefit": "会議のメモや資料づくりのような目立たない仕事にも、チームの仕事を未来へ残す力があると分かる。",
  "scene": "会議のメモや資料づくりばかり回ってきて、自分の仕事がむなしく感じるとき。",
@@ -19,7 +19,7 @@
   "支える人の力／ギロチンの夫を支えた妻（期待）",
   "地味な仕事がむなしいとき／この夫婦の絵を見てください（期待・名前も事実も弱いので不採用）"
  ],
- "caption": "メモ係は、損な役じゃない 夫はギロチン、仕事は妻が残した。\n会議のメモや資料づくりばかりでむなしく感じるときに、「その記録が、みんなの仕事を未来へ残す」と考えられるようになる話です。\n\nジャック＝ルイ・ダヴィッド《アントワーヌ・ラヴォワジエと妻マリー＝アンヌの肖像》（1788）。夫のラヴォワジエは、今の化学の土台をつくった化学者です。妻のマリー＝アンヌは、夫の実験の記録をつけ、実験の道具約170点を大きさどおりに絵にかいて、夫の本のさし絵にしました。\nこの絵は1789年の展覧会に出る予定でしたが、革命の熱をあおることをおそれた国が止めました。そして1794年、夫は税金を集める仕事をしていたことと、ある誤解から、ギロチンで処刑されます。\nでも、妻は夫の仕事を残しました。11年後の1805年、夫の論文集を本にして出したのです。\n\n会議のメモや資料づくりを、いつも引き受けてくれる人に送ってあげてください。\n💬 あなたのチームの「記録係」はだれですか？\n\n🌐 English\nAntoine Laurent Lavoisier and His Wife (1788) — Jacques-Louis David\nMarie-Anne kept the records of her husband's experiments and drew about 170 pieces of equipment for his books. After Lavoisier was guillotined in 1794, she published his collected papers in 1805.\nThose quiet records carry everyone's work into the future.\n\n#仕事の悩み #生き方 #名画 #ダヴィッド",
+ "caption": "ギロチンで消えた化学者 目立たない仕事の本当の価値。\n会議のメモや資料づくりばかりでむなしく感じるときに、「その記録が、みんなの仕事を未来へ残す」と考えられるようになる話です。\n\nジャック＝ルイ・ダヴィッド《アントワーヌ・ラヴォワジエと妻マリー＝アンヌの肖像》（1788）。夫のラヴォワジエは、今の化学の土台をつくった化学者です。妻のマリー＝アンヌは、夫の実験の記録をつけ、実験の道具約170点を大きさどおりに絵にかいて、夫の本のさし絵にしました。\nこの絵は1789年の展覧会に出る予定でしたが、革命の熱をあおることをおそれた国が止めました。そして1794年、夫は税金を集める仕事をしていたことと、ある誤解から、ギロチンで処刑されます。\nでも、妻は夫の仕事を残しました。11年後の1805年、夫の論文集を本にして出したのです。\n\n会議のメモや資料づくりを、いつも引き受けてくれる人に送ってあげてください。\n💬 あなたのチームの「記録係」はだれですか？\n\n🌐 English\nAntoine Laurent Lavoisier and His Wife (1788) — Jacques-Louis David\nMarie-Anne kept the records of her husband's experiments and drew about 170 pieces of equipment for his books. After Lavoisier was guillotined in 1794, she published his collected papers in 1805.\nThose quiet records carry everyone's work into the future.\n\n#仕事の悩み #生き方 #名画 #ダヴィッド",
  "audio_ids": [
   "1379743266787702",
   "984456724611827",
@@ -46,5 +46,9 @@
    "冒頭の一言に有名な名前がないため、強い言葉（ギロチン）と得（メモ係）を1行ずつに",
    "書き出し後：最後のショットの文字が妻の顔にかかったので寄りを直した。部屋の画像の額に絵がはまっている"
   ]
- }
+ },
+ "hook_before": "メモ係は、損な役じゃない 夫はギロチン、仕事は妻が残した",
+ "question": "あなたのチームの「記録係」はだれですか？",
+ "narration": true,
+ "narration_voice": "Open JTalk（mei）"
 }

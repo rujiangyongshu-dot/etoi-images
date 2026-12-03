@@ -3,7 +3,7 @@
  "format_name": "悩みラベル（2巡目・物語型）",
  "work": "46",
  "reuse": false,
- "hook": "足りない所より、強みを見る 欠けても70億円のダ・ヴィンチ",
+ "hook": "欠けても70億円のダ・ヴィンチ足りない所より強みを見る",
  "hook_type": "驚き",
  "benefit": "自分の欠点ばかり気になるとき、ねうちを決めるのは欠けた所ではなく、残っている強みだと分かる。",
  "scene": "面接や発表の前に、自分の足りない所ばかり数えてしまうとき。",
@@ -19,7 +19,7 @@
   "自信がない人へ（抽象的な呼びかけなので不採用）",
   "欠点を直す方法／ダ・ヴィンチの絵が教える（期待・本編で答えないので不採用）"
  ],
- "caption": "足りない所より、強みを見る 欠けても70億円のダ・ヴィンチ。\n面接や発表の前に自分の欠点ばかり数えてしまうときに、「欠けた所より、残っている強みを見せればいい」と考えられるようになる話です。\n\nレオナルド・ダ・ヴィンチ《ジネヴラ・デ・ベンチ》（1474年ごろ／1478年ごろ）。モデルは16歳の少女、ジネヴラです。うしろのトゲのある葉は、イタリア語で「ジネプロ」といい、彼女の名前にかけてあります。\n約200年前、火か水で板がいたみ、下の3分の1が切り落とされました。そこにかかれていたとされる手も、なくなりました。\nそれでも1967年、この絵は500万ドルで買われ、当時の美術品で世界一の値段になりました。今のお金で約70億円です。今も、南北アメリカでただ1つのダ・ヴィンチの絵です。\n\n自分に自信が持てない人に、送ってあげてください。\n💬 あなたの「残っている強み」は何ですか？\n\n🌐 English\nGinevra de' Benci (c. 1474/1478) — Leonardo da Vinci\nFire or water once damaged the panel, and its bottom third was cut off, along with the hands. Still, in 1967 it sold for $5 million, the highest price ever paid for a work of art at the time. It is the only painting by Leonardo in the Americas.\nShow the strengths you have, not the parts that are missing.\n\n#ダヴィンチ #名画 #仕事の悩み #自信 #生き方",
+ "caption": "欠けても70億円のダ・ヴィンチ 足りない所より強みを見る。\n面接や発表の前に自分の欠点ばかり数えてしまうときに、「欠けた所より、残っている強みを見せればいい」と考えられるようになる話です。\n\nレオナルド・ダ・ヴィンチ《ジネヴラ・デ・ベンチ》（1474年ごろ／1478年ごろ）。モデルは16歳の少女、ジネヴラです。うしろのトゲのある葉は、イタリア語で「ジネプロ」といい、彼女の名前にかけてあります。\n約200年前、火か水で板がいたみ、下の3分の1が切り落とされました。そこにかかれていたとされる手も、なくなりました。\nそれでも1967年、この絵は500万ドルで買われ、当時の美術品で世界一の値段になりました。今のお金で約70億円です。今も、南北アメリカでただ1つのダ・ヴィンチの絵です。\n\n自分に自信が持てない人に、送ってあげてください。\n💬 あなたの「残っている強み」は何ですか？\n\n🌐 English\nGinevra de' Benci (c. 1474/1478) — Leonardo da Vinci\nFire or water once damaged the panel, and its bottom third was cut off, along with the hands. Still, in 1967 it sold for $5 million, the highest price ever paid for a work of art at the time. It is the only painting by Leonardo in the Americas.\nShow the strengths you have, not the parts that are missing.\n\n#ダヴィンチ #名画 #仕事の悩み #自信 #生き方",
  "audio_ids": [
   "412971409445783",
   "258070178385696",
@@ -46,5 +46,9 @@
    "70億円は1967年の500万ドルを今のお金に直した数字なので「今のお金で」と書く",
    "「杜松」「肖像」「史上最高額」→「葉」「少女の絵」「世界一の値段」"
   ]
- }
+ },
+ "hook_before": "足りない所より、強みを見る 欠けても70億円のダ・ヴィンチ",
+ "question": "あなたの「残っている強み」は何ですか？",
+ "narration": true,
+ "narration_voice": "Open JTalk（mei）"
 }

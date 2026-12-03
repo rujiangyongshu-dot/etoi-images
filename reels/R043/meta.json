@@ -3,7 +3,7 @@
  "format_name": "前と後の比較（2巡目・物語型）",
  "work": "03",
  "reuse": false,
- "hook": "伸び悩みの抜け出し方 70歳の北斎が教えます",
+ "hook": "「70歳までの絵はダメ」北斎伸び悩みの抜け出し方",
  "hook_type": "期待",
  "benefit": "同じ仕事を何年も続けて伸び悩んだとき、「今までは練習」と考えれば、明日の仕事が伸びしろになると分かる。",
  "scene": "同じ仕事を何年も続けて、もう伸びないと感じるとき。",
@@ -19,7 +19,7 @@
   "伸び悩みは、まだ練習中のしるし／北斎の言葉（期待・言い過ぎなので不採用）",
   "仕事に飽きた人へ（抽象的な呼びかけなので不採用）"
  ],
- "caption": "伸び悩みの抜け出し方 70歳の北斎が教えます。\n同じ仕事を何年も続けて、もう伸びないと感じるときに、「今までは練習。明日が伸びしろだ」と考えられるようになる話です。\n\n葛飾北斎《神奈川沖浪裏》（1830〜32年ごろ）。この大波の絵は、富士山をかいた「富嶽三十六景」の1枚です。本当の主役は、おくにある小さな富士山です。北斎は、手前の大きな波で、富士山を小さく見せました。\nこの絵を出したとき、北斎は70歳くらいでした。6歳から60年以上、絵をかいてきた人です。\nところが数年後、北斎は本にこう書きました。「70歳までにかいた絵は、大したものではない。73歳で、やっと生き物や草木のつくりが分かってきた。110歳になれば、点1つ、線1本が生きてくるだろう」。\n\n何年も同じ仕事を続けている人に、送ってあげてください。\n💬 あなたが「まだうまくなれる」と思うことは何ですか？\n\n🌐 English\nUnder the Wave off Kanagawa (ca. 1830–32) — Katsushika Hokusai\nHokusai made this print at about 70, after more than 60 years of drawing. A few years later he wrote that nothing he drew before seventy was worth much, and that at 110 every dot and line would be alive.\nThink \"everything so far was practice\" — and tomorrow becomes room to grow.\n\n#葛飾北斎 #神奈川沖浪裏 #仕事の悩み #名画 #生き方",
+ "caption": "「70歳までの絵はダメ」北斎 伸び悩みの抜け出し方。\n同じ仕事を何年も続けて、もう伸びないと感じるときに、「今までは練習。明日が伸びしろだ」と考えられるようになる話です。\n\n葛飾北斎《神奈川沖浪裏》（1830〜32年ごろ）。この大波の絵は、富士山をかいた「富嶽三十六景」の1枚です。本当の主役は、おくにある小さな富士山です。北斎は、手前の大きな波で、富士山を小さく見せました。\nこの絵を出したとき、北斎は70歳くらいでした。6歳から60年以上、絵をかいてきた人です。\nところが数年後、北斎は本にこう書きました。「70歳までにかいた絵は、大したものではない。73歳で、やっと生き物や草木のつくりが分かってきた。110歳になれば、点1つ、線1本が生きてくるだろう」。\n\n何年も同じ仕事を続けている人に、送ってあげてください。\n💬 あなたが「まだうまくなれる」と思うことは何ですか？\n\n🌐 English\nUnder the Wave off Kanagawa (ca. 1830–32) — Katsushika Hokusai\nHokusai made this print at about 70, after more than 60 years of drawing. A few years later he wrote that nothing he drew before seventy was worth much, and that at 110 every dot and line would be alive.\nThink \"everything so far was practice\" — and tomorrow becomes room to grow.\n\n#葛飾北斎 #神奈川沖浪裏 #仕事の悩み #名画 #生き方",
  "audio_ids": [
   "3062218523947162",
   "1224866571907397",
@@ -46,5 +46,9 @@
    "引用は「取るに足らない」→「大したことない」、「成り立ち」→「生き物や草木」と小学生の言葉に",
    "最後は「今までは練習」と考える→明日が伸びしろ、で場面と考え方を言い切る"
   ]
- }
+ },
+ "hook_before": "伸び悩みの抜け出し方 70歳の北斎が教えます",
+ "question": "あなたが「まだうまくなれる」と思うことは何ですか？",
+ "narration": true,
+ "narration_voice": "Open JTalk（mei）"
 }

@@ -12,8 +12,8 @@ TSIZE=62
 HOOK_Y=0.62
 SCRIM=0.35
 SLIDES=[
- {'img':'room','cam':(0.5,0.5,1.0),'t':['ボツ案は、捨てないで','45年消えていた処刑の名画'],'size':150,'en':'Don\'t throw away rejected ideas — the execution painting that vanished for 45 years.'},
- {'hook':True,'img':'d','cam':(0.47,0.47,0.34),'t':['ボツ案は、捨てないで','45年消えていた処刑の名画'],'size':130,'en':'Don\'t throw away rejected ideas — the execution painting that vanished for 45 years.'},
+ {'img':'room','cam':(0.5,0.5,1.0),'t':['45年消えていた処刑の名画', 'ボツ案は捨てないで'],'size':150,'en':'Don\'t throw away rejected ideas — the execution painting that vanished for 45 years.'},
+ {'hook':True,'img':'d','cam':(0.47,0.47,0.34),'t':['45年消えていた処刑の名画', 'ボツ案は捨てないで'],'size':130,'en':'Don\'t throw away rejected ideas — the execution painting that vanished for 45 years.'},
  {'hook':True,'img':'d','cam':(0.47,0.5,0.5),'t':['「もうだめだ」と思ったものは、','本当にだめですか？'],'en':'Something you think is finished — is it really?'},
  {'hook':True,'img':'d','cam':(0.45,0.5,0.95),'t':['この絵は、洪水で','なくなったと思われていました。'],'en':'This painting was thought to have been lost in a flood.'},
  {'img':'d','cam':(0.44,0.62,0.6),'t':['9日間だけ女王だった少女は、','17歳ごろ処刑されました。'],'en':'Jane, queen for just nine days, was beheaded at about 17.'},

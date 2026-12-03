@@ -73,7 +73,9 @@ m = p['id']; time.sleep(5); info = call(m + '?fields=permalink,media_audio_type'
 baton = {'status': 'skipped'}
 if '--nobaton' not in sys.argv:
     try:
+        # 2026-12-03：答えたくなる問い（meta.json の "question"）があれば、それを先にコメントし、案内は2行目に
         btxt = json.load(urllib.request.urlopen(RAW + 'tools/baton.json', timeout=30))['text']
+        if meta.get('question'): btxt = '💬 ' + meta['question'].lstrip('💬 ').strip() + '\n\n' + btxt
         br = call(m + '/comments', {'message': btxt})
         baton = {'status': 'posted', 'comment_id': br['id']} if 'id' in br else {'status': 'failed', 'reason': str(br)[:200]}
     except Exception as e: baton = {'status': 'failed', 'reason': str(e)[:200]}
