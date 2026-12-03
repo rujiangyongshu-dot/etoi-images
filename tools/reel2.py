@@ -116,6 +116,14 @@ def shot_frame(i, t):  # t: 0..1 within shot
     a = 1.0 if (i == 0 or s.get('hook')) else min(1, t * DUR[i] / 0.3)  # 1枚目は最初のコマから文字を出す
     L = layers[i] if a >= 1 else Image.fromarray((np.asarray(layers[i]) * np.array([1, 1, 1, a])).astype(np.uint8))
     fr = fr.convert('RGBA')
+    if getattr(C, 'SCRIM', 0) and s.get('img') and s.get('t'):  # 明るい絵で字幕を読みやすくする暗い帯（cfg に SCRIM=0.0〜1.0 と書いたときだけ。2026-12-03）
+        global _SCRIM
+        if '_SCRIM' not in globals():
+            g = np.zeros((H, W), np.float32); ys = np.arange(H) / H
+            band = np.clip(1 - np.abs(ys - 0.69) / 0.2, 0, 1) ** 0.8
+            g[:] = (band * 255 * float(C.SCRIM))[:, None]
+            _SCRIM = Image.merge('RGBA', [Image.new('L', (W, H), 0)] * 3 + [Image.fromarray(g.astype(np.uint8))])
+        fr = Image.alpha_composite(fr, _SCRIM)
     if s.get('ring') and s.get('img'):  # 'ring':(x,y,半径px) 絵の中の一点を金の円で示す（v4）
         rx, ry, rr = s['ring']; X, Y = ring_xy(s['img'], cx + dx, cy, min(h * z, 1.0), rx, ry)
         ra = max(0.0, min(1.0, (t * DUR[i] - 0.35) / 0.35))
