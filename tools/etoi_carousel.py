@@ -50,16 +50,20 @@ def fade(base,start=.48,peak=170):
     for y in range(H):
         t=max(0,(y-H*start)/(H*(1-start))); g.putpixel((0,y),int(peak*t**1.5))
     return Image.alpha_composite(base,Image.merge('RGBA',[Image.new('L',(W,H),0)]*3+[g.resize((W,H))]))
-def text_bi(im,lines,en,size=46):
+def text_bi(im,lines,en,size=46,head=None):
     """bilingual (2026-11-20): Japanese lower on the slide, small English under it near the bottom"""
     f=sans(size)
     while max(f.getlength(x) for x in lines)>960: size-=2; f=sans(size)
-    base=fade(im.convert('RGBA'))
+    base=fade(im.convert('RGBA'),start=.30 if head else .48,peak=200 if head else 170)
     lay=Image.new('RGBA',(W,H),(0,0,0,0)); d=ImageDraw.Draw(lay); lh=int(size*1.5)
     fe=sans(27); el=wrap(d,en,fe,900)[:2]; elh=38
     eb=H-70-elh*len(el)                      # English block top
     y=int(eb-46-(len(lines)*lh-(lh-size)))   # Japanese block top
     for i,ln in enumerate(lines): d.text((W/2,y+i*lh),ln,font=f,fill=(255,255,255,255),anchor='ma')
+    if head:  # 2026-12-04「◯◯なときに見たい名画5選」：番号と教訓を大きく
+        hs=int(size*1.55); fh=bold(hs)
+        while fh.getlength(head)>980: hs-=2; fh=bold(hs)
+        d.text((W/2,y-hs-30),head,font=fh,fill=(255,255,255,255),anchor='ma')
     a=np.asarray(lay)[:,:,3]; sh=Image.fromarray(np.clip(np.asarray(Image.fromarray(a).filter(ImageFilter.GaussianBlur(7)),dtype=np.float32)*3.2,0,240).astype(np.uint8))
     base=Image.alpha_composite(Image.alpha_composite(base,Image.merge('RGBA',[Image.new('L',(W,H),0)]*3+[sh])),lay)
     lay2=Image.new('RGBA',(W,H),(0,0,0,0)); d2=ImageDraw.Draw(lay2)
@@ -99,7 +103,7 @@ for i,s in enumerate(C.SLIDES):
     else:
         im=view('__room',ROOM_CAM) if (i==0 and '__room' in SRC) else view(s['img'],s['cam'])
         if i==0 and hasattr(C,'CATEGORY') and s.get('t'): im=hook(im,s['t'],C.CATEGORY,s.get('en'))
-        elif s.get('t') and s.get('en'): im=text_bi(im,s['t'],s['en'],s.get('size',40))
+        elif s.get('t') and s.get('en'): im=text_bi(im,s['t'],s['en'],s.get('size',40),s.get('head'))
         elif s.get('t'): im=text(im,s['t'],s.get('pos'),s.get('size',40))
     im.save(f'{OUT}/{i+1:02d}.jpg',quality=90,optimize=True)
 if hasattr(C,'CAPTION') and not os.path.exists(f'{OUT}/caption.txt'): open(f'{OUT}/caption.txt','w').write(C.CAPTION.strip()+'\n')
