@@ -13,8 +13,8 @@ TSIZE=62
 HOOK_Y=0.62
 SCRIM=0.45
 SLIDES=[
- {'img':'room','cam':(0.5,0.5,1.0),'t':['「絶望しそう」と書いたモネ','おそい日も、続ければ残る'],'size':150,'en':'Monet wrote he was "close to despair" — even slow work lasts if you keep going.'},
- {'hook':True,'img':'d','cam':(0.78,0.5,0.7),'t':['「絶望しそう」と書いたモネ','おそい日も、続ければ残る'],'size':130,'en':'Monet wrote he was "close to despair" — even slow work lasts if you keep going.'},
+ {'img':'room','cam':(0.5,0.5,1.0),'t':['おそい日も、続ければ残る', '「絶望しそう」と書いたモネ'],'size':150,'en':'Even slow work lasts if you keep going — Monet wrote he was "close to despair."'},
+ {'hook':True,'img':'d','cam':(0.78,0.5,0.7),'t':['おそい日も、続ければ残る', '「絶望しそう」と書いたモネ'],'size':130,'en':'Even slow work lasts if you keep going — Monet wrote he was "close to despair."'},
  {'img':'a','cam':(0.5,0.5,1.0),'t':['天才はすらすらかける？','いいえ。'],'en':'Do geniuses paint with ease? No.'},
  {'img':'s','cam':(0.55,0.5,1.0),'t':['「仕事がどんどんおそくなり、','絶望しそうだ」と書いています。'],'en':'He wrote: "My work is getting slower and slower, and I\'m close to despair."'},
  {'img':'full','cam':(0.5,0.5,1.0),'t':['この絵は画商が買いました。','1か月後、値段はどうなった？'],'en':'An art dealer bought this painting. A month later, what happened to its price?'},

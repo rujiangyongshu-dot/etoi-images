@@ -11,8 +11,8 @@ HSIZE=78
 TSIZE=62
 HOOK_Y=0.62
 SLIDES=[
- {'img':'room','cam':(0.5,0.5,1.0),'t':['ゴヤが食堂にかいた怖い絵','評価がなくても続けていい'],'size':150,'en':'The terrifying picture Goya painted in his dining room — keep going even without praise.'},
- {'hook':True,'img':'d','cam':(0.38,0.2,0.3),'t':['ゴヤが食堂にかいた怖い絵','評価がなくても続けていい'],'size':130,'en':'The terrifying picture Goya painted in his dining room — keep going even without praise.'},
+ {'img':'room','cam':(0.5,0.5,1.0),'t':['評価がなくても続けていい', 'ゴヤが食堂にかいた怖い絵'],'size':150,'en':'Keep going even without praise — the terrifying picture Goya painted in his dining room.'},
+ {'hook':True,'img':'d','cam':(0.38,0.2,0.3),'t':['評価がなくても続けていい', 'ゴヤが食堂にかいた怖い絵'],'size':130,'en':'Keep going even without praise — the terrifying picture Goya painted in his dining room.'},
  {'img':'d','cam':(0.45,0.3,0.45),'t':['神さまが、自分の子どもを','食べている絵です。'],'en':'It shows a god eating his own child.'},
  {'img':'d','cam':(0.5,0.5,1.0),'t':['だれに見せるための絵？','A王さま B教会 C見せない'],'en':'Who was it painted for? A: the king  B: a church  C: no one'},
  {'img':'d','cam':(0.33,0.18,0.22),'t':['耳が聞こえなくなったゴヤは、','町はずれの家を買いました。'],'en':'After losing his hearing, Goya bought a house outside the city.'},

@@ -11,8 +11,8 @@ HSIZE=78
 TSIZE=62
 HOOK_Y=0.62
 SLIDES=[
- {'img':'room','cam':(0.5,0.5,1.0),'t':['国がしぶった印象派67枚','全部通らなくても前に進む'],'size':150,'en':'67 Impressionist works the state hesitated to take — keep moving even if not everything gets through.'},
- {'hook':True,'img':'d','cam':(0.6,0.45,0.35),'t':['国がしぶった印象派67枚','全部通らなくても前に進む'],'size':130,'en':'67 Impressionist works the state hesitated to take — keep moving even if not everything gets through.'},
+ {'img':'room','cam':(0.5,0.5,1.0),'t':['全部通らなくても前に進む', '国がしぶった印象派67枚'],'size':150,'en':'Keep moving even if not everything gets through — 67 Impressionist works the state hesitated to take.'},
+ {'hook':True,'img':'d','cam':(0.6,0.45,0.35),'t':['全部通らなくても前に進む', '国がしぶった印象派67枚'],'size':130,'en':'Keep moving even if not everything gets through — 67 Impressionist works the state hesitated to take.'},
  {'img':'d','cam':(0.5,0.5,1.0),'t':['交渉は、全部通らないと','失敗でしょうか？'],'en':'Is a negotiation a failure unless you get everything?'},
  {'img':'d','cam':(0.62,0.42,0.5),'t':['画家カイユボットは、','仲間の絵を買って支えました。'],'en':'The painter Caillebotte supported his friends by buying their paintings.'},
  {'img':'d','cam':(0.35,0.4,0.6),'t':['死ぬとき、67枚の名画を','国にあげると遺言しました。'],'en':'When he died, his will left 67 masterpieces to the French state.'},

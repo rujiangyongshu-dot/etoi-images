@@ -12,8 +12,8 @@ TSIZE=62
 HOOK_Y=0.62
 SCRIM=0.55
 SLIDES=[
- {'img':'room','cam':(0.5,0.5,1.0),'t':['32歳で亡くなったモネの妻','家族の時間を後回しにしない'],'size':150,'en':'Monet\'s wife, who died at 32 — don\'t put family time off.'},
- {'hook':True,'img':'d','cam':(0.6,0.2,0.32),'t':['32歳で亡くなったモネの妻','家族の時間を後回しにしない'],'size':130,'en':'Monet\'s wife, who died at 32 — don\'t put family time off.'},
+ {'img':'room','cam':(0.5,0.5,1.0),'t':['家族の時間を後回しにしない', '32歳で亡くなったモネの妻'],'size':150,'en':'Monet\'s wife, who died at 32 — don\'t put family time off.'},
+ {'hook':True,'img':'d','cam':(0.6,0.2,0.32),'t':['家族の時間を後回しにしない', '32歳で亡くなったモネの妻'],'size':130,'en':'Monet\'s wife, who died at 32 — don\'t put family time off.'},
  {'img':'d','cam':(0.5,0.5,1.0),'t':['仕事が苦しいときは、','家族はあと回しでいい？'],'en':'When work is hard, is it fine to put family off?'},
  {'img':'d','cam':(0.62,0.22,0.45),'t':['このころのモネは、お金にこまり、','友だちに借金をたのみました。'],'en':'Around this time, Monet was short of money and asked a friend for a loan.'},
  {'img':'d','cam':(0.45,0.55,0.75),'t':['そんなころ、モネは妻と','7歳の息子の散歩をかきました。'],'en':'Around then, Monet painted his wife and seven-year-old son on a walk.'},

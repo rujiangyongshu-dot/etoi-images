@@ -12,8 +12,8 @@ HSIZE=78
 TSIZE=62
 HOOK_Y=0.62
 SLIDES=[
- {'img':'room','cam':(0.5,0.5,1.0),'t':['フェルメールの天秤は空っぽ','うわさより、自分の目で見る'],'size':150,'en':'Vermeer\'s scale is empty — trust your own eyes over what people say.'},
- {'hook':True,'img':'d','cam':(0.7,0.3,0.42),'t':['フェルメールの天秤は空っぽ','うわさより、自分の目で見る'],'size':130,'en':'Vermeer\'s scale is empty — trust your own eyes over what people say.'},
+ {'img':'room','cam':(0.5,0.5,1.0),'t':['うわさより、自分の目で見る', 'フェルメールの天秤は空っぽ'],'size':150,'en':'Vermeer\'s scale is empty — trust your own eyes over what people say.'},
+ {'hook':True,'img':'d','cam':(0.7,0.3,0.42),'t':['うわさより、自分の目で見る', 'フェルメールの天秤は空っぽ'],'size':130,'en':'Vermeer\'s scale is empty — trust your own eyes over what people say.'},
  {'img':'d','cam':(0.55,0.45,0.5),'t':['この女の人は、天秤で','何かを量っています。'],'en':'This woman is weighing something on a scale.'},
  {'img':'full','cam':(0.5,0.5,1.0),'t':['何を量っていると思いますか？','A 金　B 真珠　C 何もない'],'en':'What do you think she is weighing? A: gold   B: pearls   C: nothing'},
  {'img':'d','cam':(0.33,0.56,0.28),'t':['机の上には、真珠の首かざりと','金のくさりがあります。'],'en':'On the table are a pearl necklace and a gold chain.'},

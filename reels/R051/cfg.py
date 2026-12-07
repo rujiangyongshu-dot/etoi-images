@@ -12,8 +12,8 @@ HSIZE=78
 TSIZE=62
 HOOK_Y=0.62
 SLIDES=[
- {'img':'room','cam':(0.5,0.5,1.0),'t':['死神の絵から消された手','お金で迷っても、選び直せる'],'size':150,'en':'The hand erased from a painting of Death — even when money tempts you, you can choose again.'},
- {'hook':True,'img':'d','cam':(0.15,0.36,0.2),'t':['死神の絵から消された手','お金で迷っても、選び直せる'],'size':130,'en':'The hand erased from a painting of Death — even when money tempts you, you can choose again.'},
+ {'img':'room','cam':(0.5,0.5,1.0),'t':['お金で迷っても、選び直せる', '死神の絵から消された手'],'size':150,'en':'Even when money tempts you, you can choose again — the hand erased from a painting of Death.'},
+ {'hook':True,'img':'d','cam':(0.15,0.36,0.2),'t':['お金で迷っても、選び直せる', '死神の絵から消された手'],'size':130,'en':'Even when money tempts you, you can choose again — the hand erased from a painting of Death.'},
  {'img':'d','cam':(0.3,0.38,0.42),'t':['死にかけた男の部屋に、','死神が入ってきました。'],'en':'Death steps into the room of a dying man.'},
  {'img':'d','cam':(0.52,0.43,0.2),'t':['カーテンのかげで、魔物が','お金のふくろを出しています。'],'en':'From behind the curtain, a demon holds out a bag of gold.'},
  {'img':'d','cam':(0.78,0.34,0.24),'t':['うしろでは天使が、窓の','十字架の光をさしています。'],'en':'Behind him, an angel points to the light of the crucifix in the window.'},

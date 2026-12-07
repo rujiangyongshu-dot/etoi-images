@@ -23,7 +23,10 @@ while max(f.getlength(x) for x in lines) > 980: size -= 2; f = bf(size)
 y0 = int(H * .64); lh = int(size * 1.35)
 for i, ln in enumerate(lines):
     d.text((W / 2, y0 + i * lh), ln, font=f, fill='white', anchor='ma', stroke_width=3, stroke_fill=(0, 0, 0))
-if en:
-    d.text((W / 2, y0 + len(lines) * lh + 30), en, font=ImageFont.truetype(_f('NotoSansCJK-Medium.ttc'), 30, index=0),
-           fill=(232, 226, 214), anchor='ma', stroke_width=2, stroke_fill=(0, 0, 0))
+if en:  # 長い英語は幅に収まるように折り返す（2026-12-07）
+    fe = ImageFont.truetype(_f('NotoSansCJK-Medium.ttc'), 30, index=0); rows = ['']
+    for w in en.split():
+        rows[-1] = (rows[-1] + ' ' + w).strip() if fe.getlength((rows[-1] + ' ' + w).strip()) <= 960 else rows.append(w) or rows[-1]
+    for j, r in enumerate(rows):
+        d.text((W / 2, y0 + len(lines) * lh + 30 + j * 42), r, font=fe, fill=(232, 226, 214), anchor='ma', stroke_width=2, stroke_fill=(0, 0, 0))
 im.convert('RGB').save(out, quality=92)
