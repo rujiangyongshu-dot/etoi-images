@@ -7,7 +7,7 @@ d = f'reels/{RID}'; p = f'{d}/cfg.py'; L = open(p).read().split('\n'); n = 0
 for i, l in enumerate(L):
     if "'t':" in l and n < 2:
         l = re.sub(r"'t':\s*\[[^\]]*\]", "'t':" + repr([l1, l2]), l, count=1)
-        l = re.sub(r"'en':\s*(\"[^\"]*\"|'(?:[^'\\\\]|\\\\.)*')", "'en':" + repr(en), l, count=1)
+        l = re.sub(r"'en':\s*(\"[^\"]*\"|'(?:[^'\\]|\\.)*')", "'en':" + repr(en), l, count=1)
         L[i] = l; n += 1
 open(p, 'w').write('\n'.join(L))
 m = json.load(open(f'{d}/meta.json')); cap = m['caption']; first, rest = (cap.split('\n', 1) + [''])[:2]
