@@ -1,0 +1,22 @@
+{
+ "format": "L",
+ "format_name": "名画5選（リスト型・試作L001）",
+ "work": "71,06,03,73,58",
+ "reuse": true,
+ "hook": "努力が報われないときに 見たい名画5選",
+ "hook_type": "期待",
+ "caption": "努力が報われないときに見たい名画5選。\nがんばっているのに評価されないときに、「まだ、わかる人に会っていないだけ」と考えられるようになる5枚です。\n\n① ねうちは、見る人で変わる《サルバトール・ムンディ》\n1958年、弟子の絵だと思われて45ポンドで売られました。のちにダ・ヴィンチの絵とされ、2017年に約680億円で売れました。\n\n② 誇れる仕事は、手放さない《マダムX》（サージェント）\n1884年の展覧会で笑われました。でも画家は30年以上この絵を手元に置き、「たぶん、私のいちばんの作品だ」と言って美術館に売りました。\n\n③ 伸びるのは、これから《神奈川沖浪裏》（葛飾北斎）\n70歳ごろの作品です。北斎はのちに、70歳までの絵は大したことがなく、73歳でやっと分かってきたと書きました。\n\n④ わかる人は、必ずいる《真珠の耳飾りの少女》（フェルメール）\n1881年、よごれて、だれの絵かわからない姿で売られました。2人の友だちがフェルメールだと見ぬき、今のお金で約5,000円で買いました。\n\n⑤ 笑われても、やめない《赤道のジャングル》（アンリ・ルソー）\n役所で働きながら独学で絵をかき、展覧会に出すたびに笑われました。49歳で絵に専念し、晩年はピカソに認められました。2023年、ルソーの絵は約70億円で売れています。\n\nがんばっているのに報われない同僚や友だちに、送ってあげてください。\n💬 5枚のうち、今のあなたにいちばん必要なのはどれですか？ 番号で教えてください。\n\n🌐 English\n5 masterpieces to look at when your hard work goes unrewarded: Salvator Mundi (sold for £45, later about $450 million), Madame X (laughed at, kept for 30 years), The Great Wave (Hokusai said his work before 70 was not worth much), Girl with a Pearl Earring (spotted by two friends), and The Equatorial Jungle (a self-taught painter mocked for years).\n\n#サルバトールムンディ #マダムX #神奈川沖浪裏 #真珠の耳飾りの少女 #赤道のジャングル",
+ "audio_ids": [
+  "2827969243911206",
+  "1102844232643077",
+  "383735535413036"
+ ],
+ "audio_titles": [
+  "Better Days Ahead / Lyle Workman",
+  "Kingdom (Instrumental) / Ross Lara",
+  "New Beginnings / Keith Thomas"
+ ],
+ "hypothesis": "12/4オーナー案「◯◯なときに見たい名画5選」。保存・送る率が上がるか（62.5秒）。12/9オーナー承認で投稿。交互の実験の対象外（A版のみ）",
+ "cover": "cover.jpg",
+ "hook_order": "交互の実験の対象外（A版のみ）"
+}
