@@ -13,8 +13,8 @@ TSIZE=62
 HOOK_Y=0.62
 SCRIM=0.6
 SLIDES=[
- {'img':'room','cam':(0.5, 0.5, 1.0),'t':['70歳すぎ、雑誌に笑われたターナー', '笑いものにされても、仕事は残る'],'size':150,'en':'Turner, mocked by a magazine after 70 — laughed at, but the work remains.'},
- {'hook':True,'img':'d','cam':(0.7, 0.52, 0.6),'t':['70歳すぎ、雑誌に笑われたターナー', '笑いものにされても、仕事は残る'],'size':130,'en':'Turner, mocked by a magazine after 70 — laughed at, but the work remains.'},
+ {'img':'room','cam':(0.5, 0.5, 1.0),'t':['70歳すぎて国のものに', '雑誌にからかわれたターナー'],'size':150,'en':"Over 70, his work became the nation's — turner, mocked by a magazine."},
+ {'hook':True,'img':'d','cam':(0.7, 0.52, 0.6),'t':['70歳すぎて国のものに', '雑誌にからかわれたターナー'],'size':130,'en':"Over 70, his work became the nation's — turner, mocked by a magazine."},
  {'img':'d','cam':(0.45, 0.35, 0.8),'t':['この絵を出したとき、ターナーは', '70歳をすぎていました。'],'en':'When Turner showed this painting, he was over 70.'},
  {'img':'d','cam':(0.2, 0.65, 0.6),'t':['雑誌は「油とお酢だ」と', 'この絵をからかいました。'],'en':'A magazine made fun of it: “the oil and vinegar!”'},
  {'img':'d','cam':(0.75, 0.45, 0.6),'t':['本物のクジラを見た', 'はっきりした証拠はありません。'],'en':'There is no clear proof that Turner ever saw a real whale.'},

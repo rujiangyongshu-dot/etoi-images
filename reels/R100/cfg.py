@@ -13,8 +13,8 @@ TSIZE=62
 HOOK_Y=0.62
 SCRIM=0.6
 SLIDES=[
- {'img':'room','cam':(0.5, 0.5, 1.0),'t':['企画をボツにされても、次がある', '「下品だ」と落とされた名画'],'size':150,'en':'A rejected idea is not the end — the painting thrown out as “vulgar.”'},
- {'hook':True,'img':'d','cam':(0.52, 0.42, 0.8),'t':['企画をボツにされても、次がある', '「下品だ」と落とされた名画'],'size':130,'en':'A rejected idea is not the end — the painting thrown out as “vulgar.”'},
+ {'img':'room','cam':(0.5, 0.5, 1.0),'t':['『下品だ』と落とされた絵', '今はオルセー美術館に'],'size':150,'en':"Rejected as 'vulgar' — now in the Musée d'Orsay"},
+ {'hook':True,'img':'d','cam':(0.52, 0.42, 0.8),'t':['『下品だ』と落とされた絵', '今はオルセー美術館に'],'size':130,'en':"Rejected as 'vulgar' — now in the Musée d'Orsay"},
  {'img':'d','cam':(0.62, 0.45, 0.9),'t':['この絵は、国の大きな', '展覧会で落とされました。'],'en':'This painting was rejected by the biggest official exhibition in France.'},
  {'img':'d','cam':(0.75, 0.42, 0.7),'t':['男の人のはだかが、', '「下品だ」と言われました。'],'en':'The judges called half-naked working men “vulgar.”'},
  {'img':'d','cam':(0.2, 0.35, 0.75),'t':['次の年、同じ絵を印象派の', '展覧会に出しました。'],'en':'The next year, the painter showed the same painting at the Impressionist exhibition.'},

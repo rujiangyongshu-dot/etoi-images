@@ -13,8 +13,8 @@ TSIZE=62
 HOOK_Y=0.62
 SCRIM=0.6
 SLIDES=[
- {'img': 'room', 'cam': (0.5, 0.5, 1.0), 't': ['ゴッホが病院で描いた', 'この絵、いくら？'], 'en': 'Van Gogh painted this in a hospital. How much is it worth?', 'size': 150},
- {'img': 'd', 'cam': (0.5, 0.45, 0.6), 't': ['A 73万円\u3000B 7300万円', 'C 73億円'], 'en': 'A: 730,000 yen / B: 73 million yen / C: 7.3 billion yen', 'hook': True, 'size': 130},
+ {'img': 'room', 'cam': (0.5, 0.5, 1.0), 't':['病院の庭で描いたゴッホ', '死後は300フランの絵'], 'en':'Van Gogh painted it in a hospital garden — worth 300 francs after his death', 'size': 150},
+ {'img': 'd', 'cam': (0.5, 0.45, 0.6), 't':['病院の庭で描いたゴッホ', '死後は300フランの絵'], 'en':'Van Gogh painted it in a hospital garden — worth 300 francs after his death', 'hook': True, 'size': 130},
  {'img': 'd', 'cam': (0.4, 0.4, 0.7), 't': ['ヒント。心の病気で入った', '病院の庭で描きました。'], 'en': 'Hint: he painted it in the garden of a hospital he entered for a mental illness.'},
  {'img': 'd', 'cam': (0.6, 0.55, 0.75), 't': ['病院に入ってすぐ、', '描きはじめた絵です。'], 'en': 'He started it right after he arrived.'},
  {'img': 'd', 'cam': (0.3, 0.3, 0.6), 't': ['ゴッホの死後、ある作家が', '300フランほどで買いました。'], 'en': 'After his death, a writer bought it for about 300 francs.'},

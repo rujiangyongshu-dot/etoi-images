@@ -14,8 +14,8 @@ TSIZE=62
 HOOK_Y=0.62
 SCRIM=0.6
 SLIDES=[
- {'img':'room','cam':(0.5, 0.5, 1.0),'t':['役に立てない日も、価値はある', 'お金に困ったゴッホ、最後の夏'],'size':150,'en':'You have worth, even on days you cannot help — Van Gogh, short of money, in his last summer.'},
- {'hook':True,'img':'d','cam':(0.425, 0.46, 0.8),'t':['役に立てない日も、価値はある', 'お金に困ったゴッホ、最後の夏'],'size':130,'en':'You have worth, even on days you cannot help — Van Gogh, short of money, in his last summer.'},
+ {'img':'room','cam':(0.5, 0.5, 1.0),'t':['施設を出たばかりのゴッホ', '別の絵は100年後125億円'],'size':150,'en':'Van Gogh, just out of the asylum — another painting sold for 12.5 billion yen'},
+ {'hook':True,'img':'d','cam':(0.425, 0.46, 0.8),'t':['施設を出たばかりのゴッホ', '別の絵は100年後125億円'],'size':130,'en':'Van Gogh, just out of the asylum — another painting sold for 12.5 billion yen'},
  {'hook':True,'img':'d','cam':(0.425, 0.46, 0.8),'t':['あなたは、', '足手まといじゃない。'],'size':120,'en':'You are not a burden.'},
  {'img':'d','cam':(0.22, 0.45, 0.85),'t':['1か月ほど前まで、ゴッホは', '心の病の施設にいました。'],'en':'Until about a month before this painting, Van Gogh was in an asylum.'},
  {'img':'d','cam':(0.75, 0.45, 0.85),'t':['そこへ弟から、子どもが', '病気だと手紙が来ます。'],'en':'Then his brother wrote: his child was sick.'},

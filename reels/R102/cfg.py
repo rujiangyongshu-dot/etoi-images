@@ -13,8 +13,8 @@ TSIZE=62
 HOOK_Y=0.62
 SCRIM=0.6
 SLIDES=[
- {'img':'room','cam':(0.5, 0.5, 1.0),'t':['「まねした人の絵」とされた', 'この絵、いくら？'],'size':150,'en':'It was listed as a copy by a follower. How much did it sell for?'},
- {'hook':True,'img':'d','cam':(0.42, 0.33, 0.5),'t':['A 30万円\u3000B 500万円', 'C 5億円'],'size':130,'en':'A: 300,000 yen / B: 5 million yen / C: 500 million yen'},
+ {'img':'room','cam':(0.5, 0.5, 1.0),'t':['まねした人の絵とされた', 'レンブラント本人だった'],'size':150,'en':"Called a copyist's work — it was Rembrandt himself"},
+ {'hook':True,'img':'d','cam':(0.42, 0.33, 0.5),'t':['まねした人の絵とされた', 'レンブラント本人だった'],'size':130,'en':"Called a copyist's work — it was Rembrandt himself"},
  {'img':'d','cam':(0.42, 0.33, 0.6),'t':['ヒント。「レンブラントのまねを', 'した人の絵」とされました。'],'en':'Hint: it was listed as the work of someone copying Rembrandt.'},
  {'img':'d','cam':(0.45, 0.6, 0.75),'t':['予想の値段は、', '約24万〜36万円でした。'],'en':'The estimate was about 240,000 to 360,000 yen.'},
  {'img':'d','cam':(0.6, 0.35, 0.7),'t':['「本物かも」と思った人が、', '値段を上げました。'],'en':'People who thought “it might be real” kept raising the price.'},
