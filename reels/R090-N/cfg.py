@@ -14,8 +14,8 @@ TSIZE=62
 HOOK_Y=0.62
 SCRIM=0.6
 SLIDES=[
- {'img':'room','cam':(0.5, 0.5, 1.0),'t':['炎上したマリー・アントワネット', '指示通りで怒られても、勝てる'],'size':150,'en':'The Marie Antoinette portrait that caused a scandal — blamed for doing as you were told? You can still win.'},
- {'hook':True,'img':'d','cam':(0.5, 0.37, 0.62),'t':['炎上したマリー・アントワネット', '指示通りで怒られても、勝てる'],'size':130,'en':'The Marie Antoinette portrait that caused a scandal — blamed for doing as you were told? You can still win.'},
+ {'img':'room','cam':(0.5, 0.5, 1.0),'t':['すぐ絹で描き直された', '外されたマリー王妃の絵'],'size':150,'en':"And quickly repainted in silk — Marie Antoinette's portrait was pulled from the show."},
+ {'hook':True,'img':'d','cam':(0.5, 0.37, 0.62),'t':['すぐ絹で描き直された', '外されたマリー王妃の絵'],'size':130,'en':"And quickly repainted in silk — Marie Antoinette's portrait was pulled from the show."},
  {'hook':True,'img':'d','cam':(0.5, 0.37, 0.62),'t':['怒られたのは、', 'あなたのせいじゃない。'],'size':120,'en':'Getting blamed was not your fault.'},
  {'img':'d','cam':(0.45, 0.6, 0.6),'t':['女性画家が、王妃にたのまれて', 'この絵をかきました。'],'en':'A woman painter made this portrait at the queen’s request.'},
  {'img':'d','cam':(0.45, 0.5, 0.45),'t':['でも『下着のような服だ』と', '大さわぎになります。'],'en':'But people cried, “That looks like underwear!”'},

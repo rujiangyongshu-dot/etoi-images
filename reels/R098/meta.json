@@ -53,5 +53,12 @@
  "ab": false,
  "cover": "cover.jpg",
  "front_person": "ETOIの彼女",
- "v4": true
+ "v4": true,
+ "muse_review": {
+  "date": "2026-12-22",
+  "score": 7,
+  "before": "ネットで笑われた、この顔／約470年かくれた本物",
+  "after": null,
+  "muse_reason": "笑われた顔と470年かくれた本物で逆転は強いが、ファン・エイクの名前がない。"
+ }
 }
