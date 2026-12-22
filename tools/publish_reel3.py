@@ -32,9 +32,7 @@ def exists(u):
 prob = []
 ts = [l for l in cfg.splitlines() if "'t':" in l]
 if not ts: prob.append('cfg.py に字幕がない')
-miss = [i + 1 for i, l in enumerate(ts) if "'en':" not in l]
-if miss: prob.append(f'英語字幕のないショット: {miss}')
-if '🌐 English' not in caption: prob.append('キャプションに 🌐 English がない')
+# 2026-12-22 オーナー：英語字幕は外す（日本人しか見ていないため）。英語の検査はやめた
 tags = re.findall(r'#\S+', caption.strip().splitlines()[-1])
 if len(tags) > 5: prob.append('ハッシュタグが5個を超える')
 if not exists(RAW + f'reels/{RID}.mp4'): prob.append('動画がない')
