@@ -48,6 +48,15 @@ try:
     if total > 75: prob.append(f'長さ約{total:.0f}秒（75秒以内）')  # v3（11/23）：16秒上限は効果がなかったので撤廃
 except Exception as e:
     prob.append('cfg.py を読めない: ' + str(e)[:60])
+# 2026-12-23：v4 変換でクイズの問題・選択肢が消えた R102 がそのまま出た反省。構成が壊れたリールを止める
+try:
+    _ts = [' '.join(x.get('t', [])) for x in ns.get('SLIDES', []) if not x.get('mock')]
+    _all = ' '.join(_ts)
+    if '答えは' in _all and not re.search(r'A\s*\S+.*B\s*\S+', _all): prob.append('「答えは」があるのに選択肢（A・B・C）がない')
+    if 'ヒント' in _all and not ('いくら' in _all or '？' in _all or 'A ' in _all): prob.append('「ヒント」があるのに問題がない')
+    if meta.get('v4') and any(x.get('img') == 'room' or x.get('en') for x in ns.get('SLIDES', [])): prob.append('v4 なのに部屋の画像か英語が残っている')
+except Exception:
+    pass
 # 2026-12-03 オーナー（絶対）：声のナレーション（機械の声）はブランドを傷つけるので付けない
 if "'vo':" in cfg or meta.get('narration'): prob.append('声のナレーションが入っている（12/3 オーナー：禁止）')
 if prob: raise SystemExit(json.dumps({'error': 'rule_gate', 'rid': RID, 'problems': prob}, ensure_ascii=False))
