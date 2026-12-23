@@ -13,8 +13,8 @@ TSIZE=62
 HOOK_Y=0.62
 SCRIM=0.6
 SLIDES=[
- {'img':'room','cam':(0.5,0.5,1.0),'t':['ダヴィッド作とされた女性の絵', '手柄を人のものにされても'],'size':150,'en':"The woman's painting credited to David — even when someone else gets the credit."},
- {'hook':True,'img':'d','cam':(0.54, 0.3, 0.4),'t':['ダヴィッド作とされた女性の絵', '手柄を人のものにされても'],'size':130,'en':"The woman's painting credited to David — even when someone else gets the credit."},
+ {'img':'room','cam':(0.5,0.5,1.0),'t':['約200年後に本人の名前', '女性の絵がダヴィッド作に'],'size':150,'en':"Her name came back about 200 years later — a woman's painting was called David's."},
+ {'hook':True,'img':'d','cam':(0.54, 0.3, 0.4),'t':['約200年後に本人の名前', '女性の絵がダヴィッド作に'],'size':130,'en':"Her name came back about 200 years later — a woman's painting was called David's."},
  {'img':'d','cam':(0.5, 0.5, 1.0),'t':['ある女性の画家が、', '自分の名前で出した絵です。'],'en':'A woman painter showed this picture under her own name.'},
  {'img':'d','cam':(0.5, 0.36, 0.6),'t':['でも後で、男の画家', 'ダヴィッドの絵にされました。'],'en':'Later, it was credited to David, a famous male painter.'},
  {'img':'d','cam':(0.55, 0.45, 0.75),'t':['アメリカの美術館は、', '20万ドルで買いました。'],'en':'A museum in the U.S. bought it for 200,000 dollars.'},
