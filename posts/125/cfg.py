@@ -1,0 +1,1 @@
+IMAGES={'d':'src.jpg'}
