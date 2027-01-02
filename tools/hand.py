@@ -4,6 +4,7 @@ cfg: IMAGES, DUR, END, SLIDES。SLIDES の1ショット：
   't': 手書きの文字（行のリスト） 'ty': 1行目の上端y 'size': 大きさ 'tx': 中央x 'rot': 傾き 'wr': 書く秒数（0で最初から出る）
   'prints': [{'img','crop':(x0,y0,x1,y1) 0-1,'w','c':(x,y),'rot','tape'}]
   'marks': [{'k':'circle|arrow|cross|line|text|strike', 'at':秒, 'p':(u,v) or 'px':(x,y), ...}]  p は1枚目のプリントの中の位置 0-1
+  'desk': 番号（同じ番号のショットは紙の位置とテープがつながる）。マークの 'seed' をそろえて 'dur':0 にすると、前のショットの赤ペンの跡が残る
   'peel': {'to': 画像キー, 'at':秒, 'dur':秒}  絵の具がはがれて下の絵が出る
 動きは12コマ/秒（コマ撮り）。場面はパッと切りかえる（溶かさない）。
 """
@@ -147,7 +148,7 @@ shots = [s for s in C.SLIDES if not s.get('mock')]; DUR = list(C.DUR); starts = 
 _pc = {}; _mp = {}
 def frame(i, t):
     s = shots[i]; fi = int(round(t * FPS)); boil = fi // 2
-    r = random.Random(i * 1000 + fi // 3); ox, oy = 40 + r.randint(-2, 2) + (i * 17) % 23 - 11, 40 + r.randint(-2, 2) + (i * 29) % 31 - 15
+    r = random.Random(i * 1000 + fi // 3); dk = s.get('desk', i); ox, oy = 40 + r.randint(-2, 2) + (dk * 17) % 23 - 11, 40 + r.randint(-2, 2) + (dk * 29) % 31 - 15
     fr = PAPER.crop((ox, oy, ox + W, oy + H)).copy(); loc0 = None
     for j, p in enumerate(s.get('prints', [])):
         if t < p.get('at', 0): continue
@@ -157,7 +158,7 @@ def frame(i, t):
             if pe:
                 if (i, j) not in _mp: _mp[(i, j)] = peel_maps(w, h)
                 art = peeled(art, crop(pe['to'], p['crop']).resize((w, h), Image.LANCZOS), pr, _mp[(i, j)], t)
-            _pc[key] = make_print(art, w, p.get('tape', True), i * 7 + j)
+            _pc[key] = make_print(art, w, p.get('tape', True), s.get('desk', i) * 7 + j)
         P, b, w, h = _pc[key]; an = p.get('rot', 0) + r.uniform(-.10, .10); z = 1.0; cx, cy = p['c'][0] + r.uniform(-1.2, 1.2), p['c'][1] + r.uniform(-1.2, 1.2)
         q = t - p.get('at', 0)
         if p.get('slap') and q < .17: z = 1.10 - .10 * q / .17; an += 2.2 * (1 - q / .17)  # ぺたっと置く
@@ -171,7 +172,7 @@ def frame(i, t):
     if s.get('t'):
         wr = s.get('wr', .5); at = s.get('tat', 0)
         if t >= at: write(fr, s['t'], s.get('size', 110), s.get('tx', W / 2), s.get('ty', 260), 1 if not wr else min(1, (t - at + 1 / FPS) / wr), s.get('color', INK), FB, i + 11, s.get('sw', 2.4), s.get('rot', -1))
-    for j, m in enumerate(s.get('marks', [])): mark(fr, m, t, loc0, boil, i * 50 + j)
+    for j, m in enumerate(s.get('marks', [])): mark(fr, m, t, loc0, boil, m.get('seed', i * 50 + j))
     return fr
 def at(T):
     i = min(int(np.searchsorted(starts, T + 1e-6, side='right') - 1), len(shots) - 1); return frame(i, T - starts[i])
