@@ -28,5 +28,11 @@
  ],
  "hypothesis": "v5の1本目。手書き・赤ペン・絵の具がはがれる動きで、スキップ率40%未満・平均視聴14秒以上（尺の半分）・送る1以上になるか。比べる相手は v4（R107〜R113）",
  "cover": "cover.jpg",
- "subject_female": false
+ "subject_female": false,
+ "muse_review": {
+  "date": "2027-01-02",
+  "score": null,
+  "after": null,
+  "note": "未採点。v5は旧タスクの冒頭書き直し・reel2.pyでの書き出し直しの対象にしない"
+ }
 }

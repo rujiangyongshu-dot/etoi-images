@@ -30,5 +30,11 @@
  ],
  "hypothesis": "v5の2本目。有名な名前＋おかしな悪口で止まるか",
  "cover": "cover.jpg",
- "subject_female": false
+ "subject_female": false,
+ "muse_review": {
+  "date": "2027-01-02",
+  "score": null,
+  "after": null,
+  "note": "未採点。v5は旧タスクの冒頭書き直し・reel2.pyでの書き出し直しの対象にしない"
+ }
 }
