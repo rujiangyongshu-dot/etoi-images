@@ -57,6 +57,11 @@ try:
     if meta.get('v4') and any(x.get('img') == 'room' or x.get('en') for x in ns.get('SLIDES', [])): prob.append('v4 なのに部屋の画像か英語が残っている')
 except Exception:
     pass
+# 2027-01-02 オーナー：AIっぽいものは出さない。v5「人の手」の検査（tools/check_human.py）
+try:
+    import os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from check_human import check
+    prob += check(ns, meta)
+except Exception as e: prob.append('人の手の検査ができない: ' + str(e)[:80])
 # 2026-12-03 オーナー（絶対）：声のナレーション（機械の声）はブランドを傷つけるので付けない
 if "'vo':" in cfg or meta.get('narration'): prob.append('声のナレーションが入っている（12/3 オーナー：禁止）')
 if prob: raise SystemExit(json.dumps({'error': 'rule_gate', 'rid': RID, 'problems': prob}, ensure_ascii=False))
